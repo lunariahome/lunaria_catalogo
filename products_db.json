@@ -1,5 +1,170 @@
 [
   {
+    "name": "Guarda bolsas | elastico arriba Gris",
+    "price": "$6.300",
+    "original_price": "$4.477,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/f4b8016a-07d0-459f-9a3a-540992bbdc66-0299fded010368d76d17965857538152-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Guarda bolsas | elastico arriba Gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/guarda-bolsas-elastico-arriba-gris-ncbxd/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Servilletas x 4 | Bitrama natural",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/06bc151e-db26-4472-ae39-834d461175f7-d0de78d58ead3d787317965793678123-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Bitrama natural. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-bitrama-natural-17lg9/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Servilletas x 4 | Hojas negras | 2da",
+    "price": "$10.500",
+    "original_price": "$7.435,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_3789-20726d55ff2274ca5c17965791708949-1024-1024.jpg",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Hojas negras | 2da. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-hojas-negras-2da-g87qs/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Servilletas x 4 | Raya gris medio",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/bd7ffefd-96e8-439d-89df-6215ee8b692c-3f4f93bd594492598d17965790284200-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Raya gris medio. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-raya-gris-medio-dlxr8/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Servilletas x 4 | Cuatro rayas grafito",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/88103391-40aa-404f-ab6b-113dfddefd98-79e0f910ad0f0c2a1917965788383998-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Cuatro rayas grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-cuatro-rayas-grafito-1jwl9/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Servilletas x 4 | Blanco Navidad",
+    "price": "$8.600",
+    "original_price": "$6.080,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/9706db0c-63b2-4da5-ba63-9a78c10f6927-80482522115ee893da17965783961075-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Blanco Navidad. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-blanco-navidad-uuxez/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Servilletas x 4 | Arena claro rayas blancas",
+    "price": "$8.600",
+    "original_price": "$6.080,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/02ff3595-7888-48b5-b778-138144b542fa-46e2539ae9f1bbc5ac17965782721485-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Arena claro rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-arena-claro-rayas-blancas-1qdth/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Servilletas x 4 | Gris perla",
+    "price": "$8.600",
+    "original_price": "$6.080,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/6becfe82-fe12-427e-b76e-e425deaad38d-bdb5a866e0f2fee76917965781879745-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Gris perla. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-gris-perla-1byfo/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Servilletas x 4 | Verde seco",
+    "price": "$8.600",
+    "original_price": "$6.080,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/82ecec1a-127a-49e4-9ce1-f4b443ddaa9e-fdb2677097bd7c53b817965780760578-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Verde seco. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-verde-seco-udhp9/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Servilletas x 4 | Verde raya rojo Navidad",
+    "price": "$8.600",
+    "original_price": "$6.080,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/6edb395a-5327-407a-8272-ddacd86b93c4-f09101e165edc19fa717965779616483-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Verde raya rojo Navidad. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-verde-raya-rojo-navidad-3r1g8/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Servilletas x 4 | Rojo raya verde Navidad",
+    "price": "$8.600",
+    "original_price": "$6.080,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/9c2a4a9a-0f9e-4a68-a17b-951800a1c288-31a49f1ee1992d1ee717965778062503-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Rojo raya verde Navidad. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-rojo-raya-verde-navidad-1k1ky/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "3m Mantel rayas tostado fondo manteca",
+    "price": "$28.700",
+    "original_price": "$22.945,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/100ccb50-8803-4763-9590-4786aad4801f-65be6ef6a673f2457017965029136947-1024-1024.png",
+    "desc": "Añade un toque único a tu hogar con 3m Mantel rayas tostado fondo manteca. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/3m-mantel-rayas-tostado-fondo-manteca-1sh7t/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2,5m Mantel raya Damasco",
+    "price": "$24.900",
+    "original_price": "$19.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/abe8f5dd-d77d-49dc-aeef-cd889e3fb781-811a2590cdd838cae517965758346132-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2,5m Mantel raya Damasco. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/25m-mantel-raya-amarillo-fondo-crudo-kcrsm/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2m Mantel rayas tostado fondo manteca",
+    "price": "$20.700",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/100ccb50-8803-4763-9590-4786aad4801f-2237f010159d0f2e2f17965021567294-1024-1024.png",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel rayas tostado fondo manteca. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-rayas-tostado-fondo-manteca-1xtbj/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2,5m Mantel cuatro rayas tostadas fondo crudo",
+    "price": "$24.900",
+    "original_price": "$19.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/b5866a0a-ce80-4cb1-bf7a-5597389c113d-d09768b26c7896dd4517965011927256-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2,5m Mantel cuatro rayas tostadas fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/25m-mantel-cuatro-rayas-tostadas-fondo-crudo-n6gz1/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
     "name": "2,5m Mantel cuatro raya gris fondo crudo",
     "price": "$24.900",
     "original_price": "$19.120,00",
@@ -7,6 +172,28 @@
     "desc": "Añade un toque único a tu hogar con 2,5m Mantel cuatro raya gris fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/25m-mantel-cuatro-raya-gris-fondo-crudo-les3q/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2,5m Mantel bordo",
+    "price": "$24.900",
+    "original_price": "$19.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/22509764-8dc5-4f12-aa63-1d19878cae7e-0c7fb5a8327ab327f017965762188760-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2,5m Mantel bordo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/25m-mantel-bordo-5uk9a/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2.5m Mantel tres rayas nude fondo crudo",
+    "price": "$24.900",
+    "original_price": "$19.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1962d9ea-c3b9-471e-97b4-5785a7ac82d8-efb7a9665b0f00cf7017965760158137-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2.5m Mantel tres rayas nude fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2-5m-mantel-tres-rayas-nude-fondo-crudo-zhkwf/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -29,6 +216,72 @@
     "desc": "Añade un toque único a tu hogar con 2,5m Mantel SIN Volados | Verde. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/25m-mantel-sin-volados-verde-1tszk/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Cortina Tusor con ojales metálicos | Descrude",
+    "price": "$22.900",
+    "original_price": "$16.930,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/52ac2659-1ff3-4932-9131-999c0d984eb7-1a0b91b934aadbb3cc17965745792902-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Cortina Tusor con ojales metálicos | Descrude. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/cortina-tusor-con-ojales-metalicos-arena-mz438/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Cortina Tusor con ojales metálicos | Off white",
+    "price": "$22.900",
+    "original_price": "$16.930,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/5cbf0ea7-1ab9-4362-9be7-3d5bf2f81838-0da040a9f81e9b3eb117965746519881-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Cortina Tusor con ojales metálicos | Off white. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/cortina-tusor-con-ojales-metalicos-crudo-enefh/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Cortina Tusor con ojales metálicos | Descrude raya blanca",
+    "price": "$22.900",
+    "original_price": "$16.930,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/f00b63f0-c758-4afa-95f7-c7acd648f798-70ef3edd5a3fe75aab17965746897170-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Cortina Tusor con ojales metálicos | Descrude raya blanca. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/cortina-tusor-con-ojales-metalicos-arena-raya-blanca-e1plw/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Cortina Tusor con ojales metálicos | Gris liso",
+    "price": "$22.900",
+    "original_price": "$16.930,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/195a86ef-9638-4c25-ae84-0b28cdd536ac-e6e7cb6ca8364c4c6617965747141869-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Cortina Tusor con ojales metálicos | Gris liso. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/cortina-tusor-con-ojales-metalicos-gris-liso-aa5x7/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Camino Amelia | Gris",
+    "price": "$11.200",
+    "original_price": "$5.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/9c6116cd-c43e-4188-b3ea-f2ba460cbe5c-78c84be426e4a2f10b17965754708431-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Camino Amelia | Gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/camino-amelia-gris-178ak/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Camino Amelia | Visón oscuro",
+    "price": "$11.200",
+    "original_price": "$5.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/39d8c5c9-aa3c-4a12-9b85-0f8494bf1f49-cf18d29a0e0c90949017965752740902-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Camino Amelia | Visón oscuro. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/camino-amelia-vison-oscuro-1ypw7/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -176,17 +429,6 @@
     "catalog_stock": "Ilimitado"
   },
   {
-    "name": "Servilletas x 4 | Verde Navidad",
-    "price": "$8.600",
-    "original_price": "$6.080,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/06dbe286-bc5d-4930-bc24-c34bbc9e9e0b-719f80579b248657fb17963071226049-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Verde Navidad. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-verde-navidad-c1swh/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
     "name": "Servilletas x 4 | Rojo Navidad",
     "price": "$8.600",
     "original_price": "$6.080,00",
@@ -227,39 +469,6 @@
     "desc": "Añade un toque único a tu hogar con Camino de tusor con Volados | Rojo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/camino-de-tusor-con-volados-rojo-1mdod/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Mini Pillow Mascotas | Olivia arena",
-    "price": "$21.400",
-    "original_price": "$15.840,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/6f6f1802-3946-41a0-b2c9-f7d36623140a-161a7098c9b7392cae17962426307059-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Mini Pillow Mascotas | Olivia arena. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/mini-pillow-mascotas-olivia-arena-trep4/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Mini Pillow Mascotas | Raya grafito",
-    "price": "$21.400",
-    "original_price": "$15.840,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/e8f07e09-f577-4e1a-a4d4-523236b59e2c-315267b44a568e0a1f17962258527905-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Mini Pillow Mascotas | Raya grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/mini-pillow-mascotas-raya-grafito-608rl/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Mini Pillow Mascotas | Raya visón",
-    "price": "$21.400",
-    "original_price": "$15.840,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/603b839a-7731-4060-bfa7-d419f8f24e4c-cadb796b651638788117962261946697-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Mini Pillow Mascotas | Raya visón. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/mini-pillow-mascotas-raya-vison-vqtqc/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -462,46 +671,46 @@
     "catalog_stock": "Ilimitado"
   },
   {
-    "name": "Servilletas x 4 | Franjas verdes",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/ba74758e-1ec6-407b-9c1b-590ab73c9edc-d045c886459da160c217959805934916-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Franjas verdes. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "name": "Servilletas x 4 | Raya gris",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/b398d3e0-d555-41b8-b9be-ee7099954880-dcfbef8a2b033400c517959807363400-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Raya gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-franjas-verdes-43c7g/?entry_path=category",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-raya-gris-1gawt/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Servilletas x 4 | Rayas tostado",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1c8378c7-9b31-4251-949a-b3a302efd1c3-98ad4f4c762d8a872f17959809168959-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Rayas tostado. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-rayas-tostado-1oors/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "Servilletas x 4 | Cuatro rayas gris",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/47667bb3-f691-4d3e-a2c0-ed29047d4036-c07f0ed3914062b5d917959805271132-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Cuatro rayas gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-cuatro-rayas-gris-1ppgq/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
   {
     "name": "Servilletas x 4 | Picnic verde | 2da",
-    "price": "$12.600",
-    "original_price": "$8.998,00",
+    "price": "$10.500",
+    "original_price": "$7.435,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/9d9b2b87-8670-41a3-861f-fec48d054e10-76b9a26950059f584d17959809771040-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Picnic verde | 2da. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-picnic-verde-hv3wd/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Servilletas x 4 | Cuadro negro fondo arena",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/af23eb79-330e-4eb9-b547-ad02490787b4-8d553f41be77440b9617959811164181-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Cuadro negro fondo arena. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-cuadro-negro-fondo-arena-y1l43/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Servilletas x 4 | Cuadros chicos",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/75d38ec0-e000-4505-9245-3b50e52249ef-d49ef1c5b90f30c42d17959815257272-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Cuadros chicos. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-cuadros-chicos-81gba/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -513,17 +722,6 @@
     "desc": "Añade un toque único a tu hogar con Mantel matero | Rayas verdes. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/mantel-matero-rayas-verdes-20xdu/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "3m Mantel mil rayas gris perla-crudo",
-    "price": "$28.700",
-    "original_price": "$22.945,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_8486-e36d4dcda801f04c5717957288343673-1024-1024.jpg",
-    "desc": "Añade un toque único a tu hogar con 3m Mantel mil rayas gris perla-crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/3m-mantel-mil-rayas-gris-perla-crudo-6czs2/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -546,6 +744,17 @@
     "desc": "Añade un toque único a tu hogar con 3m Mantel raya combinada tostada fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/3m-mantel-raya-combinada-tostada-fondo-crudo-18eke/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2m Mantel raya combinada tostada fondo crudo",
+    "price": "$20.700",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/9e4eb449-64e7-454b-af4b-631c71d4d78a-cd5b01491041da0f9c17957279513394-1024-1024.png",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel raya combinada tostada fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-raya-combinada-tostada-fondo-crudo-11pq6/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -579,17 +788,6 @@
     "desc": "Añade un toque único a tu hogar con Camino Greta | Corto | Verde. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/camino-greta-corto-verde-bm7d3/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Camino Greta | Corto | Arena",
-    "price": "$12.500",
-    "original_price": "$6.004,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_3258-d59edad3d5bdef6dbe17957252575824-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Camino Greta | Corto | Arena. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/camino-greta-corto-arena-wvd52/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -689,17 +887,6 @@
     "desc": "Añade un toque único a tu hogar con COMBO SURTIDO x 5 Cortinas lazo - Imagen ilustrativa. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/combo-surtido-x-5-cortinas-lazo-imagen-ilustrativa-1r7h6/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Funda bidón 20L. | Franja raya arena - terracota",
-    "price": "$9.500",
-    "original_price": "$6.742,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/7c5b650d-db25-40b8-91a3-45c5d30f4f38-72d0b8fd775d5eb33817951837449120-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Funda bidón 20L. | Franja raya arena - terracota. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/funda-bidon-20l-franja-raya-arena-terracota-5gkwm/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -935,17 +1122,6 @@
     "catalog_stock": "Ilimitado"
   },
   {
-    "name": "Alfombra Cuadrada (150x150) | Franja gris con raya fina negra",
-    "price": "$19.200",
-    "original_price": "$13.608,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_2724-8ce3348971c876053217948321993065-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Alfombra Cuadrada (150x150) | Franja gris con raya fina negra. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/alfombra-cuadrada-150x150-franja-gris-con-raya-fina-negra-uqb0q/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
     "name": "Alfombra Chica (100x150) | Franja negro-celeste",
     "price": "$15.600",
     "original_price": "$10.048,00",
@@ -1063,17 +1239,6 @@
     "desc": "Añade un toque único a tu hogar con Alfombra Chica (100x150) | Gris azulado liso. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/alfombra-chica-100x150-gris-azulado-liso-1wrbe/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Alfombra Petit (70x150) | Tres rayas verde",
-    "price": "$13.400",
-    "original_price": "$7.824,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_2957-6149e1b5b3c13c22dc17951775232208-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Alfombra Petit (70x150) | Tres rayas verde. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/alfombra-petit-70x150-tres-rayas-verde-6kefk/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -1210,6 +1375,17 @@
     "catalog_stock": "Ilimitado"
   },
   {
+    "name": "3m Mantel rayas gris fondo crudo",
+    "price": "$28.700",
+    "original_price": "$22.945,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/4e00ce67-b05a-4ca6-9938-d2f0f6646909-e3184bd65f9d69cce517940869409487-1024-1024.png",
+    "desc": "Añade un toque único a tu hogar con 3m Mantel rayas gris fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/3m-mantel-rayas-gris-fondo-crudo-g5av3/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
     "name": "2m Mantel raya grafito con raya fina",
     "price": "$20.700",
     "original_price": "$15.299,00",
@@ -1298,6 +1474,28 @@
     "catalog_stock": "Ilimitado"
   },
   {
+    "name": "2,5m Mantel fondo grafito raya blanca",
+    "price": "$24.900",
+    "original_price": "$19.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/f463a243-2fc5-46ba-a08b-aeac4df38ed7-a7813d64f15283bc2417938324815904-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2,5m Mantel fondo grafito raya blanca. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/25m-mantel-fondo-grafito-raya-blanca-hxzx6/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2,5m Mantel fondo verde raya blanca",
+    "price": "$24.900",
+    "original_price": "$19.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/677f8259-716b-4d9a-a633-7fcc619b1987-7fb22d7ef6e58f3baa17938324287609-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2,5m Mantel fondo verde raya blanca. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/25m-mantel-fondo-verde-raya-blanca-1040i/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
     "name": "2,5m Mantel Picnic negro",
     "price": "$24.900",
     "original_price": "$19.120,00",
@@ -1309,17 +1507,6 @@
     "catalog_stock": "Ilimitado"
   },
   {
-    "name": "2,5m Mantel raya combinada tostada fondo crudo",
-    "price": "$24.900",
-    "original_price": "$19.120,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/9e4eb449-64e7-454b-af4b-631c71d4d78a-94ade2b98b15e688d017938317911208-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con 2,5m Mantel raya combinada tostada fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/25m-mantel-raya-combinada-tostada-gddbn/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
     "name": "2m Mantel Picnic negro",
     "price": "$20.700",
     "original_price": "$15.299,00",
@@ -1327,6 +1514,28 @@
     "desc": "Añade un toque único a tu hogar con 2m Mantel Picnic negro. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/2m-mantel-picnic-negro-dr1hh/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2m Mantel fondo gris rayas blancas",
+    "price": "$20.700",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/8a1ecfe1-09dd-49ea-8317-597273c119a3-449cf149170126d6f817938315651399-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel fondo gris rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-fondo-gris-rayas-blancas-1799r/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "3m Mantel cuadros negros fondo crudo",
+    "price": "$28.700",
+    "original_price": "$22.945,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/e2cfd140-331f-420e-a983-57858e7b6a25-1b3d0689fcb9c874ec17938310493495-1024-1024.png",
+    "desc": "Añade un toque único a tu hogar con 3m Mantel cuadros negros fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/3m-mantel-cuadros-negros-fondo-crudo-l4l9b/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -1503,17 +1712,6 @@
     "desc": "Añade un toque único a tu hogar con 2,5m Mantel rayas tostado fondo manteca. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/25m-mantel-rayas-tostado-fondo-manteca-136k2/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "2,5m Mantel mil rayas visón oscuro",
-    "price": "$24.900",
-    "original_price": "$19.120,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/16baa7d8-47df-45ba-8bd0-0137a818c5c0-e1022f235f905d0b5117915787227316-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con 2,5m Mantel mil rayas visón oscuro. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/25m-mantel-mil-rayas-vison-oscuro-k4don/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -1815,17 +2013,6 @@
     "catalog_stock": "Ilimitado"
   },
   {
-    "name": "Guarda bolsas | Raya grafito",
-    "price": "$6.300",
-    "original_price": "$4.477,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/965add21-c613-4060-a796-76eedcaabc56-f9c2ad5822c6584c0117950962635574-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Guarda bolsas | Raya grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/guarda-bolsas-raya-grafito-14cy5/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
     "name": "Guarda bolsas | Olivia verde fondo color",
     "price": "$6.300",
     "original_price": "$4.477,00",
@@ -1936,9 +2123,20 @@
     "catalog_stock": "Ilimitado"
   },
   {
+    "name": "Servilletas x 4 | Canela",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_0068-5527ae2bdec11f512617896500447167-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Canela. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-canela-12nio/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
     "name": "Servilletas x 4 | Fondo verde raya blanca",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_0066-d045b489b7f708769217896500248837-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Fondo verde raya blanca. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
@@ -1948,8 +2146,8 @@
   },
   {
     "name": "Servilletas x 4 | Cuadros gris",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_0063-bf3480851e02e078de17896499988169-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Cuadros gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
@@ -1959,8 +2157,8 @@
   },
   {
     "name": "Servilletas x 4 | Fondo durazno raya blanca",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_0058-ebaa1c2ad8e26be79c17896499783715-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Fondo durazno raya blanca. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
@@ -1970,8 +2168,8 @@
   },
   {
     "name": "Servilletas x 4 | Fondo grafito raya blanca",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_0057-5af4ab19f431fc01f717896499576258-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Fondo grafito raya blanca. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
@@ -1981,8 +2179,8 @@
   },
   {
     "name": "Servilletas x 4 | Gris",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_0053-07f48227652bb8c53817896498824003-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
@@ -2211,6 +2409,17 @@
     "catalog_stock": "Ilimitado"
   },
   {
+    "name": "2,5m Mantel raya verde fondo crudo",
+    "price": "$24.900",
+    "original_price": "$19.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/05eae59e-34e4-4d75-b493-db394af65cc1-e7f233bcdc5e50fcd117878716802404-1024-1024.jpg",
+    "desc": "Añade un toque único a tu hogar con 2,5m Mantel raya verde fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/25m-mantel-raya-verde-fondo-crudo-v4tm9/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
     "name": "2,5m Mantel cuadros chicos negros fondo crudo",
     "price": "$24.900",
     "original_price": "$19.120,00",
@@ -2251,6 +2460,17 @@
     "desc": "Añade un toque único a tu hogar con 2m Mantel cuadros chicos negros fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/2m-mantel-cuadros-chicos-negros-fondo-crudo-14hci/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2m Mantel rayas tostado fondo crudo",
+    "price": "$20.700",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/525e1ac9-0345-4a31-964f-0c63de0d2030-df392a400376f7165a17878687603015-1024-1024.png",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel rayas tostado fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-rayas-tostado-fondo-crudo-fizpa/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -2563,6 +2783,17 @@
     "catalog_stock": "Ilimitado"
   },
   {
+    "name": "2m Mantel visón oscuro rayas blancas",
+    "price": "$20.700",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/2e2484b7-a0e9-421c-8f4f-d4c1c7cd61f9-fa07a35cda480869a917842246524674-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel visón oscuro rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-vison-oscuro-rayas-blancas-1s16u/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
     "name": "2m Mantel cuadros negros fondo crudo",
     "price": "$20.700",
     "original_price": "$15.299,00",
@@ -2779,6 +3010,17 @@
     "desc": "Añade un toque único a tu hogar con Chocolate | 50x50cm. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/chocolate-50x50cm-1js8c/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2m Mantel mil rayas visón",
+    "price": "$21.500",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/483ff6ce-7c8d-4b79-8840-550427b0b696-44e6d3d1f45bdf9d4717941546561071-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel mil rayas visón. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-mil-rayas-vison-149xf/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -3355,17 +3597,6 @@
     "catalog_stock": "Ilimitado"
   },
   {
-    "name": "Funda bidón Home Sweet Home | Negro | 20L.",
-    "price": "$12.700",
-    "original_price": "$8.312,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/b8c44971-fee3-427d-a24c-83c95d761700-c84cd97d427d544db717745691336860-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Funda bidón Home Sweet Home | Negro | 20L.. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/funda-bidon-home-sweet-home-negro-20l-1d9kh/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
     "name": "Felpudo absorbente 40x60 | Laundry Folk",
     "price": "$8.900",
     "original_price": "$6.314,00",
@@ -3553,6 +3784,17 @@
     "catalog_stock": "Ilimitado"
   },
   {
+    "name": "2m Mantel fondo verde rayas blancas",
+    "price": "$20.700",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/677f8259-716b-4d9a-a633-7fcc619b1987-6d2bd9cf200c0b70b817938314635915-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel fondo verde rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-verde-rayas-blancas-u7n9n/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
     "name": "Camino de gasa con Volados | Gris",
     "price": "$18.400",
     "original_price": "$11.025,00",
@@ -3604,6 +3846,17 @@
     "desc": "Añade un toque único a tu hogar con Alfombra baño pelo corto | Chocolate. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/alfombra-bano-pelo-corto-chocolate-yb8y7/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2m Mantel cuadros negros fondo gris",
+    "price": "$21.500",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/9596820f-588a-4912-8f89-06c3afd3967b-33d70cf05591f4e11517720466368112-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel cuadros negros fondo gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-cuadros-negros-fondo-gris-vf0ge/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -3949,39 +4202,6 @@
     "catalog_stock": "Ilimitado"
   },
   {
-    "name": "Juego cortinas jareta Gasa | Crudo",
-    "price": "$40.200",
-    "original_price": "$35.200,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/e7d6a48b-e6b1-4689-927f-f4fb7ebc371b-7e9b52b63bb2586cde17697235712625-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Juego cortinas jareta Gasa | Crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/juego-cortinas-jareta-gasa-crudo-w46tl/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Juego cortinas jareta Gasa | Arena",
-    "price": "$40.200",
-    "original_price": "$35.200,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/f455bfb6-eb79-4387-8b84-fc32ee2ba6f1-02516d75f6e89d608617697238170276-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Juego cortinas jareta Gasa | Arena. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/juego-cortinas-jareta-gasa-arena-4oh5i/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Juego cortinas jareta Gasa | Blanco",
-    "price": "$40.200",
-    "original_price": "$35.200,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/dc0adc28-d7bd-4d12-a50d-7041ea73ab74-58c70f48d83481618017697231908068-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Juego cortinas jareta Gasa | Blanco. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/juego-cortinas-jareta-gasa-blanco-1hrtx/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
     "name": "Juego cortinas jareta Gasa | Gris",
     "price": "$40.200",
     "original_price": "$35.200,00",
@@ -4099,6 +4319,17 @@
     "desc": "Añade un toque único a tu hogar con 2,5m Mantel cuadros negros y azules fondo arena. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/25m-mantel-cuadros-negros-y-azules-fondo-arena-0mrq0/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2m Mantel cuadros negros y azules fondo arena",
+    "price": "$21.500",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/5993b773-0464-4786-80c1-227cf10992f0-bcc3107ac8fc4676e417957260351916-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel cuadros negros y azules fondo arena. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-cuadros-negros-y-azules-fondo-arena-9y5zx/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -4231,6 +4462,17 @@
     "desc": "Añade un toque único a tu hogar con Contenedor Flowers | Gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/contenedor-flowers-gris-oscuro-w3mk9/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2m Mantel fondo grafito rayas blancas",
+    "price": "$20.700",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/f463a243-2fc5-46ba-a08b-aeac4df38ed7-9711183926e872ab9d17938312755572-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel fondo grafito rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-grafito-rayas-blancas-5jn7e/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -4820,7 +5062,7 @@
   {
     "name": "Servilletas x 4 | Plumero gris",
     "price": "$15.200",
-    "original_price": "$10.842,00",
+    "original_price": "$8.960,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_3782-4c46a9c3e71dfbd46517571932053940-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Plumero gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
@@ -4831,7 +5073,7 @@
   {
     "name": "Servilletas x 4 | Plumero negro",
     "price": "$15.200",
-    "original_price": "$10.842,00",
+    "original_price": "$8.960,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_3785-c6d8a0c695ef84ea5717571932353220-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Plumero negro. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
@@ -4842,7 +5084,7 @@
   {
     "name": "Servilletas x 4 | Plumero chocolate",
     "price": "$15.200",
-    "original_price": "$10.842,00",
+    "original_price": "$8.960,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_3781-96b9779cf85209001017571933698340-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Plumero chocolate. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
@@ -4853,7 +5095,7 @@
   {
     "name": "Servilletas x 4 | Hojas verdes",
     "price": "$15.200",
-    "original_price": "$10.842,00",
+    "original_price": "$8.960,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_3787-f8248cf1eb5ba4c28417571933380313-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Hojas verdes. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
@@ -4864,7 +5106,7 @@
   {
     "name": "Servilletas x 4 | Hojas negras",
     "price": "$15.200",
-    "original_price": "$10.842,00",
+    "original_price": "$8.960,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_3789-fdd5a351327c87c74117571933046176-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Hojas negras. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
@@ -4875,7 +5117,7 @@
   {
     "name": "Servilletas x 4 | Hojas gris",
     "price": "$15.200",
-    "original_price": "$10.842,00",
+    "original_price": "$8.960,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_3791-fd2882adeb23dc728a17571932731322-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Hojas gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
@@ -5298,17 +5540,6 @@
     "desc": "Añade un toque único a tu hogar con Terracota | 50x50cm. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/terracota-50x50cm/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Servilletas x 4 | Mil Rayas grafito",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_0050-ed4132ecc29e446dd517896499062218-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Mil Rayas grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-mil-rayas/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -5973,6 +6204,28 @@
     "catalog_stock": "Ilimitado"
   },
   {
+    "name": "2m Mantel rayas tostado",
+    "price": "$21.500",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1000266351-f7bc85bdf937afdab117378461008671-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel rayas tostado. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-rayas-tostado/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2m Mantel rayas verde",
+    "price": "$21.500",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1000266341-d3e2402046bb8e6e9017378454163833-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel rayas verde. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-rayas-verde/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
     "name": "2,5m Mantel rayas tostado",
     "price": "$25.400",
     "original_price": "$19.120,00",
@@ -6013,6 +6266,17 @@
     "desc": "Añade un toque único a tu hogar con 2m Mantel tostado rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/2m-mantel-tostado-rayas-blancas/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2,5m Mantel tostado rayas blancas",
+    "price": "$25.400",
+    "original_price": "$19.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1000244978-6acb3bc995e9dd6cca17346583122881-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2,5m Mantel tostado rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/25m-mantel-tostado-rayas-blancas/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -6090,17 +6354,6 @@
     "desc": "Añade un toque único a tu hogar con Manta Cafayate | Rayas Tostado. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/manta-cafayate-rayas-tostado/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Manta Cotton | Off white",
-    "price": "$25.700",
-    "original_price": "$18.200,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/79f29c2c-d83e-4bf6-8aac-b2ef47ac8bf9-9d0f625d4ad36c1d9b17749792403950-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Manta Cotton | Off white. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/manta-cotton-blanco-promo-qrytv/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -6567,13 +6820,13 @@
     "catalog_stock": "Ilimitado"
   },
   {
-    "name": "Alfombra Cuyo | 60x150cm | Lisa",
-    "price": "$19.000",
-    "original_price": "$13.760,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/screenshot_20240104_191844_gallery-a48f8e77e9f461b0a417304121958285-1024-1024.jpg",
-    "desc": "Añade un toque único a tu hogar con Alfombra Cuyo | 60x150cm | Lisa. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "name": "2m Mantel rayas grafito",
+    "price": "$20.700",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/7d522a98-e2ac-4632-ac34-e12b35b2a649-d7d0e2f1ecbbff16f017957265359607-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel rayas grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/alfombra-cuyo-60x150cm-lisa/?entry_path=category",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-rayas-grafito/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -6629,6 +6882,17 @@
     "desc": "Añade un toque único a tu hogar con Manta Cafayate | Natural y negro. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/manta-cafayate-natural-y-negro/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "2m Mantel arena rayas blancas",
+    "price": "$21.500",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1000108407-01-52a7d5f534d233ebc617287672279911-1024-1024.jpeg",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel arena rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-arena-rayas-blancas/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -6732,6 +6996,17 @@
     "catalog_stock": "Ilimitado"
   },
   {
+    "name": "3m Mantel rayas grafito",
+    "price": "$29.000",
+    "original_price": "$22.945,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/7d522a98-e2ac-4632-ac34-e12b35b2a649-b156ed485c63e4ac7c17957265552886-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 3m Mantel rayas grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/3m-mantel-rayas-grafito/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
     "name": "2,5m Mantel rayas arena/nude",
     "price": "$24.900",
     "original_price": "$19.120,00",
@@ -6816,17 +7091,6 @@
     "desc": "Añade un toque único a tu hogar con Manta tusor flecos | Gris perla. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/manta-tusor-flecos-gris-perla/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "2,5m Mantel fondo arena rayas blancas",
-    "price": "$24.900",
-    "original_price": "$19.120,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1000108408-01-a6fbe21a86d6b95aaf17155492525454-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con 2,5m Mantel fondo arena rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/25m-mantel-arena-rayas-blancas/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -6975,8 +7239,8 @@
   },
   {
     "name": "Servilletas arena rayas blancas | Set x 4",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1000064513-03ae60f78aa00c055316984126761363-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas arena rayas blancas | Set x 4. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
@@ -6996,9 +7260,20 @@
     "catalog_stock": "Ilimitado"
   },
   {
+    "name": "2m Mantel NAVIDAD lurex plateado",
+    "price": "$20.700",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/a7c048c3-98e1-4fca-a042-1f5b6ebb7d0b-4d190d4fee47139af817900449030376-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel NAVIDAD lurex plateado. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/mantel-navidad-rayas-plateadas-2m/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
     "name": "Servilletas canela rayas blancas | Set x 4",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1000061495-01-3d79e2f8c63b49a694169724065642101-aa25267bb9126f59c116972406726698-1024-1024.webp",
     "desc": "Añade un toque único a tu hogar con Servilletas canela rayas blancas | Set x 4. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
@@ -7047,17 +7322,6 @@
     "desc": "Añade un toque único a tu hogar con 2.5m Mantel NAVIDAD lurex dorado. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/mantel-navidad-rayas-doradas/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Trapito de piso Welcome crudo",
-    "price": "$6.100",
-    "original_price": "$3.536,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/screenshot_20230930_224110_gallery-a4758295ccd1f991c016961245138931-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Trapito de piso Welcome crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/trapito-de-piso-welcome-crudo/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -7513,6 +7777,28 @@
     "catalog_stock": "Ilimitado"
   },
   {
+    "name": "Servilletas x 4 | Arena",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/20221117_110918-0121-a9feccda628b78fa3f16694151004098-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Arena. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-arena/?entry_path=category",
+    "actual_stock": -1,
+    "catalog_stock": "Ilimitado"
+  },
+  {
+    "name": "3m Mantel Lupe grafito",
+    "price": "$28.700",
+    "original_price": "$22.945,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/00385136-db67-40df-b8df-66a2656266fa-677809ce2793502f7317965027016417-1024-1024.png",
+    "desc": "Añade un toque único a tu hogar con 3m Mantel Lupe grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/3m-mantel-lupe-grafito-1uxip/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
     "name": "Funda bidón 20L. | Franja Volados rojos - rojo raya verde",
     "price": "$9.500",
     "original_price": "$6.742,00",
@@ -7531,6 +7817,50 @@
     "desc": "Añade un toque único a tu hogar con 2,5m Mantel Navidad | Blanco. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
     "link": "https://www.wearehome.com.ar/productos/25m-mantel-navidad-blanco-19m59/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
+    "name": "Servilletas x 4 | Verde Navidad",
+    "price": "$8.600",
+    "original_price": "$6.080,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/06dbe286-bc5d-4930-bc24-c34bbc9e9e0b-719f80579b248657fb17963071226049-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Verde Navidad. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-verde-navidad-c1swh/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
+    "name": "Mini Pillow Mascotas | Olivia arena",
+    "price": "$21.400",
+    "original_price": "$15.840,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/6f6f1802-3946-41a0-b2c9-f7d36623140a-161a7098c9b7392cae17962426307059-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Mini Pillow Mascotas | Olivia arena. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/mini-pillow-mascotas-olivia-arena-trep4/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
+    "name": "Mini Pillow Mascotas | Raya grafito",
+    "price": "$21.400",
+    "original_price": "$15.840,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/e8f07e09-f577-4e1a-a4d4-523236b59e2c-315267b44a568e0a1f17962258527905-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Mini Pillow Mascotas | Raya grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/mini-pillow-mascotas-raya-grafito-608rl/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
+    "name": "Mini Pillow Mascotas | Raya visón",
+    "price": "$21.400",
+    "original_price": "$15.840,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/603b839a-7731-4060-bfa7-d419f8f24e4c-cadb796b651638788117962261946697-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Mini Pillow Mascotas | Raya visón. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/mini-pillow-mascotas-raya-vison-vqtqc/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
@@ -7557,13 +7887,13 @@
     "catalog_stock": 0
   },
   {
-    "name": "Servilletas x 4 | Raya gris",
+    "name": "Servilletas x 4 | Franjas verdes",
     "price": "$15.200",
     "original_price": "$10.842,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/b398d3e0-d555-41b8-b9be-ee7099954880-dcfbef8a2b033400c517959807363400-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Raya gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/ba74758e-1ec6-407b-9c1b-590ab73c9edc-d045c886459da160c217959805934916-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Franjas verdes. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-raya-gris-1gawt/?entry_path=category",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-franjas-verdes-43c7g/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
@@ -7579,28 +7909,6 @@
     "catalog_stock": 0
   },
   {
-    "name": "Servilletas x 4 | Rayas tostado",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1c8378c7-9b31-4251-949a-b3a302efd1c3-98ad4f4c762d8a872f17959809168959-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Rayas tostado. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-rayas-tostado-1oors/?entry_path=category",
-    "actual_stock": 0,
-    "catalog_stock": 0
-  },
-  {
-    "name": "Servilletas x 4 | Cuatro rayas gris",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/47667bb3-f691-4d3e-a2c0-ed29047d4036-c07f0ed3914062b5d917959805271132-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Cuatro rayas gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-cuatro-rayas-gris-1ppgq/?entry_path=category",
-    "actual_stock": 0,
-    "catalog_stock": 0
-  },
-  {
     "name": "Servilletas x 4 | Cemento rayas blancas",
     "price": "$15.200",
     "original_price": "$10.842,00",
@@ -7608,6 +7916,17 @@
     "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Cemento rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
     "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-gris-rayas-blancas-aww48/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
+    "name": "Servilletas x 4 | Cuadro negro fondo arena",
+    "price": "$12.600",
+    "original_price": "$8.960,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/af23eb79-330e-4eb9-b547-ad02490787b4-8d553f41be77440b9617959811164181-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Cuadro negro fondo arena. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-cuadro-negro-fondo-arena-y1l43/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
@@ -7623,13 +7942,46 @@
     "catalog_stock": 0
   },
   {
-    "name": "2m Mantel raya combinada tostada fondo crudo",
-    "price": "$24.100",
-    "original_price": "$18.513,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/9e4eb449-64e7-454b-af4b-631c71d4d78a-cd5b01491041da0f9c17957279513394-1024-1024.png",
-    "desc": "Añade un toque único a tu hogar con 2m Mantel raya combinada tostada fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "name": "Servilletas x 4 | Cuadros chicos",
+    "price": "$15.200",
+    "original_price": "$10.842,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/75d38ec0-e000-4505-9245-3b50e52249ef-d49ef1c5b90f30c42d17959815257272-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Cuadros chicos. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/2m-mantel-raya-combinada-tostada-fondo-crudo-11pq6/?entry_path=category",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-cuadros-chicos-81gba/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
+    "name": "3m Mantel mil rayas gris perla-crudo",
+    "price": "$28.700",
+    "original_price": "$22.945,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_8486-e36d4dcda801f04c5717957288343673-1024-1024.jpg",
+    "desc": "Añade un toque único a tu hogar con 3m Mantel mil rayas gris perla-crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/3m-mantel-mil-rayas-gris-perla-crudo-6czs2/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
+    "name": "Camino Greta | Corto | Arena",
+    "price": "$12.500",
+    "original_price": "$6.004,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_3258-d59edad3d5bdef6dbe17957252575824-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Camino Greta | Corto | Arena. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/camino-greta-corto-arena-wvd52/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
+    "name": "Funda bidón 20L. | Franja raya arena - terracota",
+    "price": "$9.500",
+    "original_price": "$6.742,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/7c5b650d-db25-40b8-91a3-45c5d30f4f38-72d0b8fd775d5eb33817951837449120-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Funda bidón 20L. | Franja raya arena - terracota. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/funda-bidon-20l-franja-raya-arena-terracota-5gkwm/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
@@ -7689,6 +8041,28 @@
     "catalog_stock": 0
   },
   {
+    "name": "Alfombra Cuadrada (150x150) | Franja gris con raya fina negra",
+    "price": "$19.200",
+    "original_price": "$13.608,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_2724-8ce3348971c876053217948321993065-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Alfombra Cuadrada (150x150) | Franja gris con raya fina negra. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/alfombra-cuadrada-150x150-franja-gris-con-raya-fina-negra-uqb0q/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
+    "name": "Alfombra Petit (70x150) | Tres rayas verde",
+    "price": "$13.400",
+    "original_price": "$7.824,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_2957-6149e1b5b3c13c22dc17951775232208-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Alfombra Petit (70x150) | Tres rayas verde. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/alfombra-petit-70x150-tres-rayas-verde-6kefk/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
     "name": "Alfombra Petit (70x150) | Raya mixta negro-celeste",
     "price": "$13.400",
     "original_price": "$7.824,00",
@@ -7700,24 +8074,13 @@
     "catalog_stock": 0
   },
   {
-    "name": "2m Mantel fondo gris rayas blancas",
-    "price": "$24.100",
-    "original_price": "$18.513,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/8a1ecfe1-09dd-49ea-8317-597273c119a3-449cf149170126d6f817938315651399-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con 2m Mantel fondo gris rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "name": "2,5m Mantel raya combinada tostada fondo crudo",
+    "price": "$24.900",
+    "original_price": "$19.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/9e4eb449-64e7-454b-af4b-631c71d4d78a-94ade2b98b15e688d017938317911208-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2,5m Mantel raya combinada tostada fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/2m-mantel-fondo-gris-rayas-blancas-1799r/?entry_path=category",
-    "actual_stock": 0,
-    "catalog_stock": 0
-  },
-  {
-    "name": "3m Mantel cuadros negros fondo crudo",
-    "price": "$33.400",
-    "original_price": "$27.766,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/e2cfd140-331f-420e-a983-57858e7b6a25-1b3d0689fcb9c874ec17938310493495-1024-1024.png",
-    "desc": "Añade un toque único a tu hogar con 3m Mantel cuadros negros fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/3m-mantel-cuadros-negros-fondo-crudo-l4l9b/?entry_path=category",
+    "link": "https://www.wearehome.com.ar/productos/25m-mantel-raya-combinada-tostada-gddbn/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
@@ -7766,6 +8129,17 @@
     "catalog_stock": 0
   },
   {
+    "name": "2,5m Mantel mil rayas visón oscuro",
+    "price": "$24.900",
+    "original_price": "$19.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/16baa7d8-47df-45ba-8bd0-0137a818c5c0-e1022f235f905d0b5117915787227316-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2,5m Mantel mil rayas visón oscuro. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/25m-mantel-mil-rayas-vison-oscuro-k4don/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
     "name": "Funda bidón 20L. | Franja Chocolate-Terracota",
     "price": "$9.500",
     "original_price": "$6.742,00",
@@ -7788,13 +8162,13 @@
     "catalog_stock": 0
   },
   {
-    "name": "Servilletas x 4 | Canela",
-    "price": "$15.200",
-    "original_price": "$10.842,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_0068-5527ae2bdec11f512617896500447167-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Canela. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "name": "Guarda bolsas | Raya grafito",
+    "price": "$6.300",
+    "original_price": "$4.477,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/965add21-c613-4060-a796-76eedcaabc56-f9c2ad5822c6584c0117950962635574-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Guarda bolsas | Raya grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-canela-12nio/?entry_path=category",
+    "link": "https://www.wearehome.com.ar/productos/guarda-bolsas-raya-grafito-14cy5/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
@@ -7850,17 +8224,6 @@
     "desc": "Añade un toque único a tu hogar con Funda bidón 20L. | Olivia avellana - gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
     "link": "https://www.wearehome.com.ar/productos/funda-bidon-20l-olivia-avellana-gris-1omab/?entry_path=category",
-    "actual_stock": 0,
-    "catalog_stock": 0
-  },
-  {
-    "name": "2m Mantel rayas tostado fondo crudo",
-    "price": "$24.100",
-    "original_price": "$18.513,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/525e1ac9-0345-4a31-964f-0c63de0d2030-df392a400376f7165a17878687603015-1024-1024.png",
-    "desc": "Añade un toque único a tu hogar con 2m Mantel rayas tostado fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/2m-mantel-rayas-tostado-fondo-crudo-fizpa/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
@@ -8008,6 +8371,17 @@
     "catalog_stock": 0
   },
   {
+    "name": "Funda bidón Home Sweet Home | Negro | 20L.",
+    "price": "$12.700",
+    "original_price": "$8.312,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/b8c44971-fee3-427d-a24c-83c95d761700-c84cd97d427d544db717745691336860-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Funda bidón Home Sweet Home | Negro | 20L.. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/funda-bidon-home-sweet-home-negro-20l-1d9kh/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
     "name": "Camino de tusor con Volados | Verde oscuro",
     "price": "$20.400",
     "original_price": "$12.960,00",
@@ -8026,17 +8400,6 @@
     "desc": "Añade un toque único a tu hogar con Mantel redondo 180cmø | Grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
     "link": "https://www.wearehome.com.ar/productos/mantel-redondo-180cm-grafito-1lmia/?entry_path=category",
-    "actual_stock": 0,
-    "catalog_stock": 0
-  },
-  {
-    "name": "2m Mantel fondo verde rayas blancas",
-    "price": "$20.700",
-    "original_price": "$15.299,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/677f8259-716b-4d9a-a633-7fcc619b1987-6d2bd9cf200c0b70b817938314635915-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con 2m Mantel fondo verde rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/2m-mantel-verde-rayas-blancas-u7n9n/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
@@ -8107,24 +8470,35 @@
     "catalog_stock": 0
   },
   {
-    "name": "2m Mantel cuadros negros y azules fondo arena",
-    "price": "$21.500",
-    "original_price": "$18.513,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/5993b773-0464-4786-80c1-227cf10992f0-bcc3107ac8fc4676e417957260351916-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con 2m Mantel cuadros negros y azules fondo arena. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "name": "Juego cortinas jareta Gasa | Crudo",
+    "price": "$40.200",
+    "original_price": "$35.200,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/e7d6a48b-e6b1-4689-927f-f4fb7ebc371b-7e9b52b63bb2586cde17697235712625-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Juego cortinas jareta Gasa | Crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/2m-mantel-cuadros-negros-y-azules-fondo-arena-9y5zx/?entry_path=category",
+    "link": "https://www.wearehome.com.ar/productos/juego-cortinas-jareta-gasa-crudo-w46tl/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
   {
-    "name": "2m Mantel fondo grafito rayas blancas",
-    "price": "$24.100",
-    "original_price": "$18.513,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/f463a243-2fc5-46ba-a08b-aeac4df38ed7-9711183926e872ab9d17938312755572-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con 2m Mantel fondo grafito rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "name": "Juego cortinas jareta Gasa | Arena",
+    "price": "$40.200",
+    "original_price": "$35.200,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/f455bfb6-eb79-4387-8b84-fc32ee2ba6f1-02516d75f6e89d608617697238170276-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Juego cortinas jareta Gasa | Arena. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/2m-mantel-grafito-rayas-blancas-5jn7e/?entry_path=category",
+    "link": "https://www.wearehome.com.ar/productos/juego-cortinas-jareta-gasa-arena-4oh5i/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
+    "name": "Juego cortinas jareta Gasa | Blanco",
+    "price": "$40.200",
+    "original_price": "$35.200,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/dc0adc28-d7bd-4d12-a50d-7041ea73ab74-58c70f48d83481618017697231908068-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Juego cortinas jareta Gasa | Blanco. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/juego-cortinas-jareta-gasa-blanco-1hrtx/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
@@ -8206,6 +8580,17 @@
     "catalog_stock": 0
   },
   {
+    "name": "Servilletas x 4 | Mil Rayas grafito",
+    "price": "$15.200",
+    "original_price": "$10.842,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/img_0050-ed4132ecc29e446dd517896499062218-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Servilletas x 4 | Mil Rayas grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/servilletas-x-4-mil-rayas/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
     "name": "Posafuente Algodón ovalado | Natural",
     "price": "$13.800",
     "original_price": "$5.986,00",
@@ -8250,17 +8635,6 @@
     "catalog_stock": 0
   },
   {
-    "name": "2m Mantel rayas tostado",
-    "price": "$21.500",
-    "original_price": "$18.513,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1000266351-f7bc85bdf937afdab117378461008671-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con 2m Mantel rayas tostado. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/2m-mantel-rayas-tostado/?entry_path=category",
-    "actual_stock": 0,
-    "catalog_stock": 0
-  },
-  {
     "name": "3m Mantel gris perla",
     "price": "$29.000",
     "original_price": "$27.766,00",
@@ -8272,24 +8646,24 @@
     "catalog_stock": 0
   },
   {
-    "name": "2,5m Mantel tostado rayas blancas",
-    "price": "$25.400",
-    "original_price": "$23.137,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1000244978-6acb3bc995e9dd6cca17346583122881-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con 2,5m Mantel tostado rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "name": "Manta Cotton | Off white",
+    "price": "$25.700",
+    "original_price": "$18.200,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/79f29c2c-d83e-4bf6-8aac-b2ef47ac8bf9-9d0f625d4ad36c1d9b17749792403950-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Manta Cotton | Off white. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/25m-mantel-tostado-rayas-blancas/?entry_path=category",
+    "link": "https://www.wearehome.com.ar/productos/manta-cotton-blanco-promo-qrytv/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
   {
-    "name": "2m Mantel rayas grafito",
-    "price": "$24.100",
-    "original_price": "$18.513,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/7d522a98-e2ac-4632-ac34-e12b35b2a649-d7d0e2f1ecbbff16f017957265359607-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con 2m Mantel rayas grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "name": "Alfombra Cuyo | 60x150cm | Lisa",
+    "price": "$19.000",
+    "original_price": "$13.760,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/screenshot_20240104_191844_gallery-a48f8e77e9f461b0a417304121958285-1024-1024.jpg",
+    "desc": "Añade un toque único a tu hogar con Alfombra Cuyo | 60x150cm | Lisa. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/2m-mantel-rayas-grafito/?entry_path=category",
+    "link": "https://www.wearehome.com.ar/productos/alfombra-cuyo-60x150cm-lisa/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
@@ -8305,13 +8679,24 @@
     "catalog_stock": 0
   },
   {
-    "name": "2m Mantel arena rayas blancas",
-    "price": "$21.500",
-    "original_price": "$18.513,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1000108407-01-52a7d5f534d233ebc617287672279911-1024-1024.jpeg",
-    "desc": "Añade un toque único a tu hogar con 2m Mantel arena rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "name": "2m Mantel rayas gris",
+    "price": "$20.700",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1000160920-36ba5bec5f0ff8de1417287672009699-1024-1024.jpg",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel rayas gris. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
-    "link": "https://www.wearehome.com.ar/productos/2m-mantel-arena-rayas-blancas/?entry_path=category",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-rayas-gris/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
+    "name": "2,5m Mantel fondo arena rayas blancas",
+    "price": "$24.900",
+    "original_price": "$19.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/1000108408-01-a6fbe21a86d6b95aaf17155492525454-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2,5m Mantel fondo arena rayas blancas. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/25m-mantel-arena-rayas-blancas/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
@@ -8323,6 +8708,17 @@
     "desc": "Añade un toque único a tu hogar con Juego cortinas jareta Tusor | Blanco. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
     "link": "https://www.wearehome.com.ar/productos/juego-cortinas-jareta-tusor-blanco-nemhj/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
+    "name": "Trapito de piso Welcome crudo",
+    "price": "$6.100",
+    "original_price": "$3.536,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/screenshot_20230930_224110_gallery-a4758295ccd1f991c016961245138931-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Trapito de piso Welcome crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/trapito-de-piso-welcome-crudo/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
