@@ -22,11 +22,11 @@
     "catalog_stock": "Ilimitado"
   },
   {
-    "name": "Cesto Vietnamita 21cm",
+    "name": "Cesto Vietnamita 25cm",
     "price": "$22.600",
     "original_price": "$16.730,00",
     "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/7c2e2567-aa53-4477-aa85-c447efc1e4ee-36702e59ab00b5781217980563050118-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Cesto Vietnamita 21cm. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "desc": "Añade un toque único a tu hogar con Cesto Vietnamita 25cm. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/cesto-vietnamita-21cm-xsgg4/?entry_path=category",
     "actual_stock": -1,
@@ -139,17 +139,6 @@
     "desc": "Añade un toque único a tu hogar con Tote Bag + Lona XL p/ 2 personas | Flores y Cangrejo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/tote-bag-lona-xl-p-2-personas-flores-y-cangrejo-7db9n/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "Pack x 5 - Paño cocina Rayas grises - fondo blanco",
-    "price": "$12.700",
-    "original_price": "$9.050,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/d12e8e20-0577-455d-93a2-7314fedeeb5e-470947b6dfc64e3cf917977780420480-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con Pack x 5 - Paño cocina Rayas grises - fondo blanco. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/pack-x-5-pano-cocina-rayas-grises-fondo-blanco-1dl8n/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -1375,17 +1364,6 @@
     "catalog_stock": "Ilimitado"
   },
   {
-    "name": "2m Mantel Lola grafito",
-    "price": "$20.700",
-    "original_price": "$15.299,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/a930f5ea-40a8-458b-b827-ed6232759454-0542a5b85c25a49d1d17940856992636-1024-1024.png",
-    "desc": "Añade un toque único a tu hogar con 2m Mantel Lola grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/2m-mantel-lola-grafito-j4q5i/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
     "name": "Guarda bolsas | Verde palta liso",
     "price": "$6.300",
     "original_price": "$4.477,00",
@@ -2295,17 +2273,6 @@
     "desc": "Añade un toque único a tu hogar con 2,5m Mantel rayas gris fondo crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "",
     "link": "https://www.wearehome.com.ar/productos/25m-mantel-rayas-gris-fondo-crudo-16f2p/?entry_path=category",
-    "actual_stock": -1,
-    "catalog_stock": "Ilimitado"
-  },
-  {
-    "name": "2,5m Mantel raya gruesa grafito y blanco",
-    "price": "$24.900",
-    "original_price": "$19.120,00",
-    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/930295bc-3186-42c1-87c9-2eed48ba7efb-9c63bc7ff96d174cc917842244574894-1024-1024.webp",
-    "desc": "Añade un toque único a tu hogar con 2,5m Mantel raya gruesa grafito y blanco. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
-    "stock_msg": "",
-    "link": "https://www.wearehome.com.ar/productos/25m-mantel-raya-gruesa-grafito-y-blanco-139ae/?entry_path=category",
     "actual_stock": -1,
     "catalog_stock": "Ilimitado"
   },
@@ -6402,6 +6369,17 @@
     "catalog_stock": "Ilimitado"
   },
   {
+    "name": "Pack x 5 - Paño cocina Rayas grises - fondo blanco",
+    "price": "$12.700",
+    "original_price": "$9.050,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/d12e8e20-0577-455d-93a2-7314fedeeb5e-470947b6dfc64e3cf917977780420480-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con Pack x 5 - Paño cocina Rayas grises - fondo blanco. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/pack-x-5-pano-cocina-rayas-grises-fondo-blanco-1dl8n/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
     "name": "Set x 6 | Almohadón para silla | Nube | Rosa",
     "price": "$55.200",
     "original_price": "$45.984,00",
@@ -7128,6 +7106,17 @@
     "catalog_stock": 0
   },
   {
+    "name": "2m Mantel Lola grafito",
+    "price": "$20.700",
+    "original_price": "$15.299,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/a930f5ea-40a8-458b-b827-ed6232759454-0542a5b85c25a49d1d17940856992636-1024-1024.png",
+    "desc": "Añade un toque único a tu hogar con 2m Mantel Lola grafito. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/2m-mantel-lola-grafito-j4q5i/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
     "name": "Guarda bolsas | Verde oscuro liso",
     "price": "$6.300",
     "original_price": "$4.477,00",
@@ -7740,6 +7729,17 @@
     "desc": "Añade un toque único a tu hogar con 2m Mantel mil rayas gris perla-crudo. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
     "stock_msg": "Agotado",
     "link": "https://www.wearehome.com.ar/productos/2m-mantel-mil-rayas-gris-perla-crudo-1090o/?entry_path=category",
+    "actual_stock": 0,
+    "catalog_stock": 0
+  },
+  {
+    "name": "2,5m Mantel raya gruesa grafito y blanco",
+    "price": "$24.900",
+    "original_price": "$19.120,00",
+    "img": "https://acdn-us.mitiendanube.com/stores/002/491/269/products/930295bc-3186-42c1-87c9-2eed48ba7efb-9c63bc7ff96d174cc917842244574894-1024-1024.webp",
+    "desc": "Añade un toque único a tu hogar con 2,5m Mantel raya gruesa grafito y blanco. Diseñado con materiales de alta calidad y un acabado excepcional para complementar cualquier estilo de decoración.",
+    "stock_msg": "Agotado",
+    "link": "https://www.wearehome.com.ar/productos/25m-mantel-raya-gruesa-grafito-y-blanco-139ae/?entry_path=category",
     "actual_stock": 0,
     "catalog_stock": 0
   },
